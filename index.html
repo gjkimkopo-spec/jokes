@@ -1,0 +1,65 @@
+<html>
+	<head>
+		<style>
+			body{
+				text-align:center;
+				background-color:#66FFFF;
+			}
+			.hh1{
+				color:red;
+			}
+			.hh2{
+				color:green;
+			}
+			.hr1{
+				width:60%;
+				height:5%;
+				background-color:pink;
+				border:none;
+			}
+			.hr2{
+				width:60%;
+				height:5%;
+				background-color:lightgreen;
+				border:none;
+			}
+			button{
+				width:30%;
+				height:10%;
+				font-size:2em;
+				background-color:lightgreen;
+				color:green;
+				border:none;
+				border-radius:30px;
+			}
+		</style>
+		<script>
+			let audio;
+
+			function audioON()
+			{
+				if(!audio){
+					audio = new Audio("I started a joke.mp3");
+				}
+				audio.play();
+			}
+			function audioOFF()
+			{
+				if(audio){
+					audio.pause();
+					audio.currentTime=0;
+					audio = null;
+				}
+			}
+		</script>
+	</head>
+	<body>
+		<h1 class='hh1'> 버튼을 이용한 오디오 재생 </h1>
+		<hr class='hr1'>
+		<img src='11.png'><br>
+		<button onclick='audioON();'> 오디오 재생 </button>
+		<button onclick='audioOFF();'> 오디오 정지 </button>
+		<hr class='hr2'>
+		<h1 class='hh2'> 작성자 : 홍 길 동 </h1>
+	</body>
+</html>
